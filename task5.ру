@@ -1,0 +1,13 @@
+# Пересчёт минут в часы и минуты
+
+MINUTES_PER_HOUR = 60
+
+total_minutes = int(input("Введите количество минут: "))
+
+if total_minutes < 0:
+    print("Ошибка: количество минут не может быть отрицательным")
+else:
+    full_hours = total_minutes // MINUTES_PER_HOUR
+    remaining_minutes = total_minutes % MINUTES_PER_HOUR
+
+    print(f"{total_minutes} минуты - это {full_hours} час {remaining_minutes} минут.")
