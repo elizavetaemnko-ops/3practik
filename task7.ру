@@ -1,0 +1,11 @@
+# Определение купе по номеру места
+
+SEATS_PER_COUPE = 4
+
+seat_number = int(input("Введите номер места: "))
+
+if seat_number < 1 or seat_number > 9 * SEATS_PER_COUPE:
+    print("Ошибка: в вагоне места с 1 по 36")
+else:
+    coupe_number = (seat_number - 1) // SEATS_PER_COUPE + 1
+    print(coupe_number)
