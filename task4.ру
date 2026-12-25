@@ -1,0 +1,13 @@
+# Деление мандаринов между школьниками
+
+schoolchildren_count = int(input("Количество школьников: "))
+tangerines_count = int(input("Количество мандаринов: "))
+
+if schoolchildren_count <= 0:
+    print("Ошибка: школьников должно быть хотя бы один")
+else:
+    tangerines_per_child = tangerines_count // schoolchildren_count
+    tangerines_in_basket = tangerines_count % schoolchildren_count
+
+    print(tangerines_per_child)
+    print(tangerines_in_basket)
