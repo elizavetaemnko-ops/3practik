@@ -1,0 +1,10 @@
+# Вычисление sin x + cos x + tg^2 x по углу в градусах
+
+import math
+
+angle_degrees = float(input("Введите угол x в градусах: "))
+
+angle_radians = math.radians(angle_degrees)
+
+result = math.sin(angle_radians) + math.cos(angle_radians) + math.tan(angle_radians) ** 2
+print(result)
