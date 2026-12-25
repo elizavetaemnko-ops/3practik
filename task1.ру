@@ -1,0 +1,8 @@
+# Вычисление выражения: пол числа + потолок числа
+
+import math
+
+x = float(input("Введите число x: "))
+
+result = math.floor(x) + math.ceil(x)
+print(result)
